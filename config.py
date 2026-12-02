@@ -9,7 +9,6 @@ APP_NAME = "DARK-JWT-INSPECTOR"
 VERSION = "4.0.4"
 DEVELOPER = "DARK IBRAHIM"
 TITLE = "Bug Bounty Hunter & Cyber Security Expert"
-FACEBOOK = "https://www.facebook.com/profile.php?id=61580661413217"
 GITHUB = "https://github.com/darkibrahim193-tech"
 TELEGRAM = "@Hunter_1B4H14"
 
@@ -68,7 +67,6 @@ def identity_block():
         [
             "  Developer : %s" % DEVELOPER,
             "  Title     : %s" % TITLE,
-            "  Facebook  : %s" % FACEBOOK,
             "  GitHub    : %s" % GITHUB,
             "  Telegram  : %s" % TELEGRAM,
         ]
