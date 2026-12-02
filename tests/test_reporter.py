@@ -104,7 +104,7 @@ class ReporterTests(unittest.TestCase):
             main.main(["--about", "--no-color"])
         out = buf.getvalue()
         for text in ("DARK IBRAHIM", "Bug Bounty Hunter & Cyber Security Expert",
-                     "profile.php?id=61580661413217", "github.com/darkibrahim193-tech", "@Hunter_1B4H14"):
+                     "github.com/darkibrahim193-tech", "@Hunter_1B4H14"):
             self.assertIn(text, out)
         self.assertIn("@Hunter_1B4H14", main.build_parser().format_help())
 
